@@ -1,3 +1,5 @@
+## Scrum master: Cosmin
+
 ## Sprint 2 Planning
 **Time:** Tuesday to Wednesday  
 **Standups:** Morning / Afternoon  
