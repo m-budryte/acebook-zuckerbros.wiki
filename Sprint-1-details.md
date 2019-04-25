@@ -12,11 +12,11 @@
 **Team 1: Alex and Cosmin**
 
 **Tickets:**
-CI/CD [Points: 5]  
+CI/CD [20]  
 
 **Team 2: Masha and Lauren**
 
 **Tickets:**
-Implement logic for CRUD operations on posts [5]  
+Implement logic for CRUD operations on posts [13]  
 Show posts [1]  
 Domain modeling [1]  
