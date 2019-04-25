@@ -29,6 +29,20 @@ end
 Check results at:
 file:///[project-path]/acebook-zuckerbros/coverage/index.html#_AllFiles
 
+For Badges:  
+Add to Gemfile:
+
+gem 'simplecov-console' # creates a console/table after running the tests
+gem 'simplecov-shields-badge' # require: false uses Shields.io to create a coverage badge
+
+ADD to Readme:
+[![Coverage](https://m-budryte.github.io/acebook-zuckerbros/badge.svg)](https://github.com/m-budryte/acebook-zuckerbros)
+
+Add to the top of your tests/helper.rb file
+
+require 'shields_badge'
+SimpleCov.formatter = SimpleCov::Formatter::ShieldsBadge
+
 Links:
 https://github.com/colszowka/simplecov
 https://andycroll.com/ruby/use-simplecov/
