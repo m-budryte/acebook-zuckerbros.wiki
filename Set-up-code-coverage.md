@@ -25,9 +25,19 @@ Add to top of spec/spec_helper.rb or test/test_helper.rb
 require 'simplecov'
 require 'simplecov-console'
 require 'shields_badge'
-SimpleCov.start 'rails' # starts measuring the test coverage
-SimpleCov.formatter = SimpleCov::Formatter::Console # creates the console
-SimpleCov.formatter = SimpleCov::Formatter::ShieldsBadge # creates the badge
+
+SimpleCov.start 'rails' do # starts measuring the test coverage
+  # filters remove selected folder from test coverage
+  add_filter '/bin/'
+  add_filter '/db/'
+  add_filter '/spec/' # for rspec
+  add_filter '/test/' # for minitest
+end
+
+SimpleCov.formatter = SimpleCov::Formatter::MultiFormatter[
+  SimpleCov::Formatter::ShieldsBadge, # creates the badge
+  SimpleCov::Formatter::Console, # creates the console
+]
 ```
 
 The badge is located in the main folder: badge.svg
