@@ -1,16 +1,16 @@
 
 In order to deploy the app: 
 
-Sign up for aws account and open an elastic beanstalk account (select region, etc), create an app and environment
+- Sign up for aws account and open an elastic beanstalk account (select region, etc), create an app and environment
 Download AWS Cli console. Log in, select environment which you created on aws
 
-On aws console on webpage, modify database to postgres (if deploying in postgres). On database.yml, specify production database to aws, with environment variables
+- On aws console on webpage, modify database to postgres (if deploying in postgres). On database.yml, specify production database to aws, with environment variables
 
-For manual deployment : enter 'eb deploy' in command line
+- For manual deployment : enter 'eb deploy' in command line
 
 Automatic deployment: 
 
-configure travis.yml to include deploy:
+- configure travis.yml to include deploy:
 
 
 
