@@ -1,9 +1,9 @@
 ## Scrum master: Cosmin
 
 ## Sprint 2 Planning
-**Time:** Tuesday to Wednesday  
+**Time:** Thursday to Friday  
 **Standups:** Morning / Afternoon  
-**Retro:** Wednesday evening  
+**Retro:** Friday evening  
 
 ### User stories estimation and assignment
 - reassess the points assigned to user stories
