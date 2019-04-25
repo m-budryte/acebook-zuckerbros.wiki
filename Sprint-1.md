@@ -1,6 +1,6 @@
 ## Scrum master: Masha
 
-## Sprint Planning
+## Sprint 1 Planning
 **Time:** Tuesday to Wednesday  
 **Standups:** Morning / Afternoon  
 **Retro:** Wednesday evening  
