@@ -12,18 +12,18 @@
 **Team 1: Alex and Cosmin**
 
 **Tickets:**
-Add Test Coverage, Code Quality, and Code Style checks [5]  
+Add Test Coverage, Code Quality, and Code Style checks [8]  
 Git wiki - added details for setting up Code Coverage, Code QUality and Code Style cheques [1]  
-Git Wiki Travis and AWS section for sprint 1 [1]  
-Users can sign in [10]  
-Users can sign up [10]  
+Git Wiki Travis and AWS section for sprint 1 [1]
+Users can sign in [20]  
+Users can sign up [20]  
 Git wiki - sprint 1 details and sprint 2 details [1]  
 
 **Team 2: Masha and Lauren**
 
 **Tickets:**
-Posts show the date they were posted [5]  
-Users can update and delete their own posts [5]  
+Posts show the date they were posted [8]  
+Users can update and delete their own posts [13]  
 Posts appear with newest post first [1]  
 Posts can have new lines in them [?]  
 Git Wiki CRUD posts [1]  
