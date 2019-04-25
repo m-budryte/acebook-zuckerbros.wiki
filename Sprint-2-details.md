@@ -13,10 +13,10 @@
 
 **Tickets:**
 Add Test Coverage, Code Quality, and Code Style checks [8]  
-Git wiki - added details for setting up Code Coverage, Code QUality and Code Style cheques [1]  
-Git Wiki Travis and AWS section for sprint 1 [1]
-Users can sign in [20]  
-Users can sign up [20]  
+Git wiki - added details for setting up Code Coverage, Code Quality and Code Style cheques [1]  
+Git Wiki Travis and AWS section for sprint 1 [1]  
+Users can sign in [13]    
+Users can sign up [13]    
 Git wiki - sprint 1 details and sprint 2 details [1]  
 
 **Team 2: Masha and Lauren**
