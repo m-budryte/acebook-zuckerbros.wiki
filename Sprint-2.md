@@ -1,3 +1,3 @@
 Planning session
 - Unestimated tickets - estimate complexity
-- Assign tickets fro sprint 2
+- Assign tickets for sprint 2
