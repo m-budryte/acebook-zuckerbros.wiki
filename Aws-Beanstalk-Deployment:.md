@@ -14,7 +14,7 @@ Automatic deployment: 
 
 
 
-Aws Deployment (learning path):
+Aws Deployment (what we learned):
 
 In this challenge to deploy , we chose the difficult path of deploying to aws instead of Heroku. This was partly because some previous apps deployed by some team members to Heroku were slow. AWS beanstalk required some configuration in the environment, and it required some research to find out what they were. We were trying to deploy an existing app, so chose not to upload a zip file, which isn't very git friendly. We configured the database.yml file to be aws, and then changed configuration in aws console from mysql(default) to postgres. And then the manual deployment was quite simple, with just 'eb deploy' command. 
 
