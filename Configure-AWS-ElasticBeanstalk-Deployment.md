@@ -37,7 +37,6 @@ You can check if this was correctly set here: `~/.aws`
 AWS website:
 - Sign up for an AWS Free account (12 months) and create an application in ElasticBeanstalk (select region, etc)
 - On the application page created above, create an environment now to host your app
-- [What do you mean by this Alex? ]On the AWS console page, modify database to postgres (if deploying in postgres). 
 - On database.yml, specify production database to AWS, and use the AWS required environment variables 
 
 ```ruby
@@ -98,7 +97,7 @@ For deployment we decided as a team to deploy to the AWS platform instead of Her
 
 Also, one technical reason was that some previous apps deployed to Heroku were slow. AWS EB required some initial painful configuration of the environment, which we handled by doing research and testing out a variety of settings in order to successfully deploy a Rails app with a postgres database. 
 
-In order to achieve automatic deployment, the first step was to achieve deployment via the terminal. We configured the database.yml file to connect to the aws database in production, followed by changes of the AWS EB configuration in aws console from mysql(default) to postgres.  [ALEX - what was the command for this]
+In order to achieve automatic deployment, the first step was to achieve deployment via the terminal. We configured the database.yml file to connect to the aws database in production, followed by changes of the AWS EB configuration in aws console from mysql(default) to postgres.  
 
 Manual deployment was quite simple from there one, with just 'eb deploy' command. The alternative was to use the AWS website and upload a zip file of the application: this would not meet our goals for this project.   
  
