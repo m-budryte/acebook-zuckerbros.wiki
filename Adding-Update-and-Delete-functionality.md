@@ -1,4 +1,4 @@
-#Update and Delete
+# Update and Delete
 
 Ruby on Rails framework is built on two main principles: **Conventions over configurations** and **Don't repeat yourself (DRY)**. It also heavily relies on the **Model-View-Controller** and clearly defines the separation of concerns.
 
