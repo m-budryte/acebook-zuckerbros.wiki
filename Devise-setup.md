@@ -200,3 +200,5 @@ In the test file include the following
 
     # text omitted
 ```
+Links:  
+https://devhints.io/devise  
