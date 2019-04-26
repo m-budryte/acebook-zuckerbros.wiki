@@ -1,4 +1,4 @@
-Scrum master: ALex
+Scrum master: Alex
 
 Calculate team velocity:
 
