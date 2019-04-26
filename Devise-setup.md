@@ -202,3 +202,4 @@ In the test file include the following
 ```
 Links:  
 https://devhints.io/devise  
+https://teamtreehouse.com/community/first-name-last-name-and-profile-name-not-saving-in-database  
