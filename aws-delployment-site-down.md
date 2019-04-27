@@ -9,19 +9,26 @@ So Alex had a look at the problem  during the weekend, and he had a look at the 
 add_reference :posts, :user, foreign_key: true
 ````
 
-After this, he went to the production database and reset it adding in a config file to run reset command when deploying. This reset the database. Migration would then be done every time it is deployed, which was what was before.
+
+
+After this, he went to the production database and reset it adding in a config file to run reset command when deploying. This reset the database. Migration would then be done every time it is deployed, which was what was before. 
 ```
 container_commands:
-  01_db_migrate:	  01_db_migrate:
-    command: rake db:migrate	    command: rake db:reset  
+  01_db_migrate:
+    command: rake db:reset  
 ```
 
+He also deleted posts table using:
+```
+eb ssh
+ssh> cd /var/app/current && bin/rails c
+```
 
+The problem was that the existing production database did not have user_id on them, which was now required after migration. This creates a dependency. 
 
-
-
-
+Lesson:
+Lesson here is that next time when doing migration when a new model comes up, we can do a migration so that it doesn't require user_id to be filled, and its optional, or we have it so that if user has not signed in to post (for some reason maybe because before condition was missed, that automatically makes it to assign to a 'dummy' user (say user_id 1)
 
 
 To follow up during next week:
-- team members: drop database locally for 
+- team members: drop database locally and set up migration again with rake commands.
