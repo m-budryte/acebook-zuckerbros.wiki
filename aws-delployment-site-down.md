@@ -18,7 +18,7 @@ container_commands:
     command: rake db:reset  
 ```
 
-He also deleted posts table using:
+He also deleted database using:
 ```
 eb ssh
 ssh> cd /var/app/current && bin/rails c
