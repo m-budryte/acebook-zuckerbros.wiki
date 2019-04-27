@@ -35,3 +35,4 @@ How to implement it will be discussed and with team and tutor
 
 To follow up during next week:
 - team members: drop database locally and set up migration again with rake commands.
+**- walk through the process how a post is created and how a user_id is attached (which steps, methods, etc)**
