@@ -28,7 +28,7 @@ Lesson:
 
 Lesson here is that next time when doing migration when a new model comes up, 
 - We can do a migration so that it doesn't require user_id to be filled, and its optional, 
-- Or we have it so that if user has not signed in to post (for some reason maybe because before condition was missed, that automatically makes it to assign to a 'dummy' user (say user_id 1). This would fill in the user_id box. And Alex suspects that it should be done in the user model (maybe related to devise).
+- Or we have it so that if user has not signed in to post (for some reason, maybe because before condition was missed, that automatically makes it to assign to a 'dummy' user (say user_id 1). This would fill in the user_id box. And Alex suspects that it should be done in the user model (maybe related to devise).
 
 How to implement it will be discussed and with team and tutor
 
