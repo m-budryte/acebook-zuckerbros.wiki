@@ -27,7 +27,8 @@ ssh> cd /var/app/current && bin/rails c
 The problem was that the existing production database did not have user_id on them, which was now required after migration. This creates a dependency. 
 
 Lesson:
-Lesson here is that next time when doing migration when a new model comes up, we can do a migration so that it doesn't require user_id to be filled, and its optional, or we have it so that if user has not signed in to post (for some reason maybe because before condition was missed, that automatically makes it to assign to a 'dummy' user (say user_id 1)
+
+Lesson here is that next time when doing migration when a new model comes up, we can do a migration so that it doesn't require user_id to be filled, and its optional, or we have it so that if user has not signed in to post (for some reason maybe because before condition was missed, that automatically makes it to assign to a 'dummy' user (say user_id 1). How to implement it will be discussed and with team and tutor
 
 
 To follow up during next week:
