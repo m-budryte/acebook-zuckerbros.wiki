@@ -18,11 +18,7 @@ container_commands:
     command: rake db:reset  
 ```
 
-He also deleted database using:
-```
-eb ssh
-ssh> cd /var/app/current && bin/rails c
-```
+
 
 The problem was that the existing production database did not have user_id on them, which was now required after migration. This creates a dependency. 
 
