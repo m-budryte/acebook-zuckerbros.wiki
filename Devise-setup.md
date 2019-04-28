@@ -200,3 +200,7 @@ In the test file include the following
 
     # text omitted
 ```
+Links:  
+https://devhints.io/devise  
+https://teamtreehouse.com/community/first-name-last-name-and-profile-name-not-saving-in-database  
+https://www.youtube.com/watch?v=zJYuLebl-Js  <- this helped me implement devise
