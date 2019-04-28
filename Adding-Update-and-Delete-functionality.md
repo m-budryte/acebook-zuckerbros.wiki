@@ -61,4 +61,6 @@ Following Michael's advice we established a rule within out team not to deploy f
 
 ## Update
 
-This part took the longest, as at first the action did not handle requests correctly. For some reason it accepted the parameters, provided from the view but fail to update it in the database, replacing the attribute 'message' with 'nil'.
+This part took the longest, as at first the action did not handle requests correctly.
+
+The error we getting was that the form for update cannot be rendered and after some research it turned out that the `respond_to` method can be used. This helper method acts on the ActionController superclass and has an ability to render HTML template and return it to the client.
